@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+# Local captures and result data
+photos/
+*.jpg
+*.jpeg
+*.png
+*.csv
+count_summary.txt
+
+# Private or temporary local files
+应用组-考核资料.docx
+test_wifi.py
+scan_wifi.py
+test_*.py

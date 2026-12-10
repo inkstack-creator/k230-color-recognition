@@ -1,0 +1,40 @@
+{
+  "photo_dir": "/data/photos",
+  "pixels_threshold": 300,
+  "area_threshold": 300,
+  "blue_min_fill": 0.8,
+  "thresholds": {
+    "RED": [
+      20,
+      100,
+      20,
+      127,
+      0,
+      127
+    ],
+    "YELLOW": [
+      55,
+      100,
+      -20,
+      10,
+      40,
+      127
+    ],
+    "BLUE": [
+      15,
+      85,
+      -30,
+      70,
+      -128,
+      -20
+    ],
+    "GREEN": [
+      20,
+      90,
+      -128,
+      -10,
+      0,
+      80
+    ]
+  }
+}
